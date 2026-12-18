@@ -141,4 +141,4 @@ export const stackLayers = [
 
 // Create a free form at https://formspree.io, then put its ID (the part after /f/) here
 // or set VITE_FORMSPREE_ID in Vercel. Without it, the form opens the visitor's email app.
-export const FORMSPREE_ID = import.meta.env.VITE_FORMSPREE_ID || ''
+export const FORMSPREE_ID = import.meta.env.VITE_FORMSPREE_ID || 'mzegavzw'
