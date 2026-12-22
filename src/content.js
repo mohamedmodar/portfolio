@@ -84,17 +84,34 @@ export const projects = [
       { label: 'PostgreSQL', note: '8 tables' },
     ],
   },
+  {
+    name: 'TuneTag',
+    kind: 'Music genre tagging app',
+    role: 'Personal project, built solo end to end',
+    repo: 'https://github.com/mohamedmodar/music-genre-classification',
+    images: [
+      { src: '/projects/tunetag-analysis.webp', w: 1600, h: 1000, alt: 'TuneTag result page: a track tagged Metal, with ten 3-second slices that all agree and a score for every genre', label: 'Track analysis' },
+      { src: '/projects/tunetag-playlist.webp', w: 1600, h: 1000, alt: 'TuneTag playlist page: 13 songs sorted into genre groups, each with a download button for its playlist file', label: 'Sorted playlist' },
+    ],
+    summary:
+      'Tags music by genre. Upload one track to see how the model hears it, slice by slice, or drop in up to 50 songs and get them sorted into genre playlists you can download. It began as a Kaggle notebook; I audited it, fixed how it was evaluated and rebuilt it as a full-stack app.',
+    points: [
+      'Found that the notebook’s 88% accuracy was inflated by data leakage, then retrained with song-level splits: an SVM tags 84% of songs it has never heard, against 77% for the original model on the same test.',
+      'Rebuilt feature extraction from raw audio with librosa, 58 features per 3-second slice, and checked it against the dataset’s own values.',
+      'Built a NestJS API on PostgreSQL and Prisma with argon2 auth, rotating refresh cookies and a background job queue in Postgres that sorts playlists in batches.',
+      'Ships as four services with Docker Compose behind a single Nginx entry point, covered by 108 tests across the API, the ML service and the frontend.',
+    ],
+    stack: ['TypeScript', 'React', 'NestJS', 'PostgreSQL', 'Prisma', 'Python', 'FastAPI', 'scikit-learn', 'librosa', 'Docker'],
+    flow: [
+      { label: 'React', note: 'Upload and results' },
+      { label: 'NestJS API', note: 'Auth, queue, playlists' },
+      { label: 'FastAPI', note: 'librosa + SVM' },
+      { label: 'PostgreSQL', note: 'Analyses, playlists' },
+    ],
+  },
 ]
 
 export const smallProjects = [
-  {
-    name: 'Music genre classification',
-    repo: 'https://github.com/mohamedmodar/music-genre-classification',
-    image: { src: '/projects/music-waves.webp', w: 913, h: 431, alt: 'Waveform of a 30-second reggae track from the dataset' },
-    summary:
-      'Classifies songs into 10 genres from audio features. Compared a neural-network baseline (64%) with KNN and Random Forest models that reached up to 88% accuracy under cross-validation.',
-    stack: ['Python', 'Scikit-learn', 'Neural networks', 'Jupyter'],
-  },
   {
     name: 'Retail data analysis in R',
     repo: 'https://github.com/mohamedmodar/data-analysis-by-R',
@@ -106,9 +123,9 @@ export const smallProjects = [
 ]
 
 export const skills = [
-  { group: 'Backend', items: ['Python', 'FastAPI', 'Node.js', 'Express', 'TypeScript', 'REST API design', 'Microservices', 'JWT, bcrypt, rate limiting'] },
-  { group: 'Data', items: ['PostgreSQL', 'MongoDB', 'SQL', 'SQLAlchemy', 'Data modelling', 'Web scraping', 'Pandas, NumPy', 'Pydantic validation'] },
-  { group: 'Machine learning', items: ['XGBoost', 'Scikit-learn', 'TensorFlow', 'Recommender systems', 'LLM integration (Gemini)'] },
+  { group: 'Backend', items: ['Python', 'FastAPI', 'Node.js', 'NestJS', 'Express', 'TypeScript', 'REST API design', 'Microservices', 'JWT, bcrypt, rate limiting'] },
+  { group: 'Data', items: ['PostgreSQL', 'MongoDB', 'SQL', 'SQLAlchemy', 'Prisma', 'Data modelling', 'Web scraping', 'Pandas, NumPy', 'Pydantic validation'] },
+  { group: 'Machine learning', items: ['XGBoost', 'Scikit-learn', 'TensorFlow', 'Recommender systems', 'Audio features (librosa)', 'LLM integration (Gemini)'] },
   { group: 'Delivery', items: ['Docker, Compose', 'GitHub Actions CI/CD', 'Pytest', 'Nginx', 'Linux', 'Git'] },
   { group: 'Frontend', items: ['React', 'JavaScript (ES6+)', 'Tailwind CSS'] },
 ]
@@ -133,10 +150,10 @@ export const community = [
 export const stackLayers = [
   { name: 'Data', tools: 'PostgreSQL, MongoDB, SQL, data modelling, scraping and cleaning', example: 'Collected and cleaned 4,000+ listings into the dataset behind Inveslty.' },
   { name: 'Models', tools: 'XGBoost, Scikit-learn, TensorFlow, SBERT, Gemini', example: 'A pricing model at R² 0.902 and a three-model hybrid recommender.' },
-  { name: 'Backend & APIs', tools: 'Python, FastAPI, Node.js, Express, TypeScript, JWT, rate limiting', example: '21 REST endpoints across 9 routers for NovaLearn.' },
+  { name: 'Backend & APIs', tools: 'Python, FastAPI, Node.js, NestJS, Express, TypeScript, JWT, rate limiting', example: '21 REST endpoints across 9 routers for NovaLearn.' },
   { name: 'Delivery', tools: 'Docker, Compose, GitHub Actions, Pytest, Nginx, Linux', example: '14 integration tests and a CI/CD pipeline shipping 3 services.' },
   { name: 'Interface', tools: 'React, JavaScript, Tailwind CSS', example: 'The screens people actually use, wired to the APIs underneath.' },
-  { name: 'The product', tools: 'Everything above, working as one', example: 'Inveslty and NovaLearn: complete products, from idea to deployment.' },
+  { name: 'The product', tools: 'Everything above, working as one', example: 'Inveslty, NovaLearn and TuneTag: complete products, from idea to deployment.' },
 ]
 
 // Create a free form at https://formspree.io, then put its ID (the part after /f/) here

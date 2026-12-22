@@ -236,7 +236,7 @@ function Work() {
         <SectionHead
           id="work"
           title="Selected work"
-          intro="Two complete products I designed and built end to end, plus smaller studies in data and machine learning."
+          intro="Three complete products I designed and built end to end, plus a smaller study in data analysis."
         />
         {projects.map((p) => (
           <article key={p.name} className="project">
@@ -264,7 +264,7 @@ function Work() {
         ))}
 
         <div className="small-projects">
-          <h3 className="sub-title">Smaller studies</h3>
+          <h3 className="sub-title">A smaller study</h3>
           <div className="small-grid">
             {smallProjects.map((p) => (
               <article key={p.name} className="small-project">

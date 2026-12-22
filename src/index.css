@@ -341,6 +341,15 @@ a:hover { color: var(--gold-soft); text-decoration-color: var(--gold-soft); }
 .small-project h4 a:hover { text-decoration: underline; }
 .small-project p { color: var(--muted); }
 .small-shot { margin-bottom: 1.25rem; }
+/* a single study sits image-left, text-right instead of stretching across the page */
+@media (min-width: 760px) {
+  .small-project:only-child {
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); grid-template-rows: auto auto auto 1fr;
+    column-gap: clamp(1.5rem, 4vw, 3.5rem); align-items: start;
+  }
+  .small-project:only-child .small-shot { grid-row: 1 / span 4; margin: 0; }
+  .small-project:only-child > :not(.small-shot) { grid-column: 2; }
+}
 .small-shot img { aspect-ratio: 16 / 9; object-position: top center; filter: brightness(.94); }
 
 /* ---------- About ---------- */
