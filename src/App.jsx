@@ -344,10 +344,13 @@ function Experience() {
           {timeline.map((t) => (
             <li key={t.what}>
               <p className="when">{t.when}</p>
-              <div>
-                <h3>{t.what}</h3>
-                <p className="where">{t.where}</p>
-                <p>{t.detail}</p>
+              <div className="with-logo">
+                <img className="org-logo" src={t.logo} alt="" width="64" height="64" loading="lazy" />
+                <div>
+                  <h3>{t.what}</h3>
+                  <p className="where">{t.where}</p>
+                  <p>{t.detail}</p>
+                </div>
               </div>
             </li>
           ))}
@@ -356,10 +359,13 @@ function Experience() {
         <h3 className="sub-title">Community and writing</h3>
         <ul className="community">
           {community.map((c) => (
-            <li key={c.what}>
-              <h4>{c.what}</h4>
-              <p className="where">{c.where}, {c.when}</p>
-              <p>{c.detail}</p>
+            <li key={c.what} className="with-logo">
+              <img className="org-logo" src={c.logo} alt="" width="64" height="64" loading="lazy" />
+              <div>
+                <h4>{c.what}</h4>
+                <p className="where">{c.where}, <span className="nowrap">{c.when}</span></p>
+                <p>{c.detail}</p>
+              </div>
             </li>
           ))}
         </ul>

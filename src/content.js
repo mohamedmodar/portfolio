@@ -20,7 +20,7 @@ export const profile = {
 
 export const about = [
   'I’m a software developer focused on building practical, full-stack applications, with a stronger interest in backend engineering, APIs, databases and system integration. I enjoy connecting different technologies into one reliable product and solving real problems with it.',
-  'I graduated in Computer Science from Alexandria University in 2025. Since then I’ve delivered a complete learning platform for a client team as a freelancer, and led a four-person team as the only engineer on an AI-powered real-estate platform.',
+  'I graduated in Computer Science from Alexandria University in 2025. Since then I’ve delivered a complete learning platform for a client team as a freelancer, and led a four-person team as the only software engineer on an AI-powered real-estate platform.',
   'Outside code I edit, organise and read. I co-founded Medad, a cultural and scientific magazine, and I help run book clubs and lectures at Bayt El Hayah, a cultural space in Alexandria.',
 ]
 
@@ -35,7 +35,7 @@ export const projects = [
   {
     name: 'Inveslty',
     kind: 'AI real-estate investment platform',
-    role: 'Team lead and sole engineer on a graduation project',
+    role: 'Team lead and sole software engineer on a graduation project',
     repo: 'https://github.com/mohamedmodar/Inveslty',
     images: [
       { src: '/projects/inveslty-home.webp', w: 822, h: 733, alt: 'Inveslty home page: a 3D model of Alexandria where each tower is a district, as tall as its average price per square metre', label: 'Home' },
@@ -132,18 +132,20 @@ export const skills = [
 
 export const learning = 'Currently learning Apache Airflow, Apache Spark, AWS (S3, Glue) and data warehousing.'
 
+// Newest first
 export const timeline = [
-  { when: 'Jul – Oct 2023', what: 'Backend Developer Trainee', where: 'Sprints, remote', detail: 'Built backend services with Node.js, Express and MongoDB: REST APIs, JWT auth and data models.' },
-  { when: 'Oct 2024 – May 2025', what: 'React Developer Intern', where: 'Digital Egypt Pioneers Initiative (DEPI), Alexandria', detail: 'Built React apps on REST APIs with multiple teams in a six-month programme.' },
-  { when: '2025', what: 'Team Lead & Engineer, Inveslty', where: 'Graduation project', detail: 'Led four people as the only engineer, from data collection to deployed product.' },
-  { when: '2025', what: 'BSc Computer Science', where: 'Faculty of Computers and Data Science, Alexandria University', detail: 'Graduated with grade Very Good.' },
-  { when: '2025', what: 'Freelance Engineer, NovaLearn', where: 'Client project', detail: 'Delivered a full-stack learning platform for an external team, end to end.' },
+  { logo: '/logos/novalearn.svg', when: '2025', what: 'Freelance Engineer, NovaLearn', where: 'Client project', detail: 'Delivered a full-stack learning platform for an external team, end to end.' },
+  { logo: '/logos/fcds.webp', when: '2025', what: 'BSc Computer Science', where: 'Faculty of Computers and Data Science, Alexandria University', detail: 'Graduated with grade Very Good.' },
+  { logo: '/logos/inveslty.webp', when: '2025', what: 'Team Lead & Engineer, Inveslty', where: 'Graduation project', detail: 'Led four people as the only software engineer, from data collection to deployed product.' },
+  { logo: '/logos/depi.webp', when: 'Oct 2024 – May 2025', what: 'React Developer Intern', where: 'Digital Egypt Pioneers Initiative (DEPI), Alexandria', detail: 'Built React apps on REST APIs with multiple teams in a six-month programme.' },
+  { logo: '/logos/sprints.webp', when: 'Jul – Oct 2023', what: 'Backend Developer Trainee', where: 'Sprints, remote', detail: 'Built backend services with Node.js, Express and MongoDB: REST APIs, JWT auth and data models.' },
 ]
 
+// Newest first
 export const community = [
-  { what: 'Co-founder & Editor-in-Chief', where: 'Medad, cultural-scientific magazine', when: '2022 – 2025', detail: 'Led editorial planning of 10+ issues for 200+ readers.' },
-  { what: 'Volunteer & Events Organiser', where: 'Bayt El Hayah Cultural Space', when: '2023 – now', detail: 'Book clubs, seminars and lectures for 50–60 people; helps run the community library.' },
-  { what: 'Vice Head, Media & Marketing', where: 'HackerRank Campus Club, FCDS', when: '2022 – 2024', detail: 'Co-organised “Ctrl + A”, a 200-person career event.' },
+  { logo: '/logos/bayt-el-hayah.webp', what: 'Volunteer & Events Organiser', where: 'Bayt El Hayah Cultural Space', when: '2023 – now', detail: 'Book clubs, seminars and lectures for 50–60 people; helps run the community library.' },
+  { logo: '/logos/medad.webp', what: 'Co-founder & Editor-in-Chief', where: 'Medad, cultural-scientific magazine', when: '2022 – 2025', detail: 'Led editorial planning of 10+ issues for 200+ readers.' },
+  { logo: '/logos/hackerrank.webp', what: 'Vice Head, Media & Marketing', where: 'HackerRank Campus Club, FCDS', when: '2022 – 2024', detail: 'Co-organised “Ctrl + A”, a 200-person career event.' },
 ]
 
 // The interactive pyramid: the layers every product I build stands on, from the base up

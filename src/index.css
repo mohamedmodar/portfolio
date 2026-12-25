@@ -394,6 +394,19 @@ a:hover { color: var(--gold-soft); text-decoration-color: var(--gold-soft); }
 .community h4 { font-size: 1.2rem; margin-bottom: .3rem; }
 .community p:last-child { color: color-mix(in srgb, var(--limestone) 85%, var(--muted)); }
 
+/* organisation logos: one square tile size, whatever the original shape */
+.nowrap { white-space: nowrap; }
+.with-logo { display: flex; gap: 1.25rem; align-items: flex-start; }
+.with-logo > div { min-width: 0; flex: 1; }
+.org-logo {
+  flex: none; width: 64px; height: 64px; border-radius: 3px; margin-top: .15rem;
+  border: 1px solid color-mix(in srgb, var(--gold) 35%, var(--night-3));
+}
+@media (max-width: 640px) {
+  .with-logo { gap: 1rem; }
+  .org-logo { width: 52px; height: 52px; }
+}
+
 /* ---------- Contact ---------- */
 .contact { padding-bottom: var(--section); }
 .contact-grid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: clamp(2.5rem, 7vw, 6rem); align-items: start; }
